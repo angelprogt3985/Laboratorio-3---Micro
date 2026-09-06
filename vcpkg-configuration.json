@@ -1,0 +1,14 @@
+{
+ "registries": [
+  {
+   "name": "arm",
+   "kind": "artifact",
+   "location": "https://artifacts.tools.arm.com/vcpkg-registry"
+  }
+ ],
+ "requires": {
+  "arm:debuggers/arm/armdbg": "6.10.1",
+  "arm:tools/arm/mdk-toolbox": "1.1.0",
+  "arm:models/arm/avh-fvp": "11.31.28"
+ }
+}
